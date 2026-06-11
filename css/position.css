@@ -1,0 +1,53 @@
+.c1{
+    position: relative;
+}
+
+.d1{
+    background-color: aliceblue;
+    position: relative;
+    padding: 15px;
+    z-index: 1;
+    border: 2px solid black;
+    height: 10px;
+    margin: 30px;
+}
+
+.d2{
+    background-color: yellow;
+    position: absolute;
+    z-index: 2;
+    border: 2px solid black;
+    height: 10px;
+    padding: 15px;
+    margin: 65px;
+    top: 40px;
+}
+
+.div{
+    position: relative;
+    background-color: orange;
+    border: 2px solid red;
+    padding: 2px;
+}
+
+
+.d3{
+    background-color: orange;
+    position: relative;
+    z-index: 3;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 20px;
+}
+
+
+.d4{
+    background-color: yellow;
+    position: absolute;
+    z-index: 4;
+    border: 2px solid black;
+    height: 10px;
+    padding: 15px;
+    margin: 160px;
+    top: 100px;
+}

@@ -1,0 +1,51 @@
+.grid{
+    /* background-color: aqua; */
+    display: grid;
+    grid-template-columns: 125px 125px 125px 125px;
+    flex-direction: row;
+    grid-template-rows: 125px 125px 125px ;
+    gap: 10px;
+
+
+}
+
+.div1{
+    background-color: green;
+    grid-row:1/4;
+    border: 1px solid green;
+    
+}
+
+.div2{
+    background-color: green;
+    grid-column:2/4 ;
+    border: 1px solid green
+}
+
+.div3{
+    background-color: brown;    
+    border: 1px solid brown;
+}
+
+.div4{
+    grid-row: 2/3;
+    background-color: yellow;
+}
+
+.div5{
+    background-color: brown;
+    grid-row: 2/3;
+}
+
+.div6{
+    background-color: brown;
+}
+
+.div7{
+    background-color: yellow;
+}
+
+.div8{
+    background-color: green;
+    grid-row: 2/4;
+}

@@ -1,0 +1,22 @@
+body{
+    /* background-color: cornflowerblue; */
+}
+
+.design-div1{
+    background-color: blue;
+    height: 500px;
+    width: 500px;
+    display: flex;
+}
+.design2{
+    background-color: brown;
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+}
+.design3{
+    background-color: rgb(18, 237, 54);
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+}

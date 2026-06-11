@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HRMS Dashboard</title>
+<link rel="stylesheet" href="BEM1.css">
+</head>
+<body>
+
+<div class="hrms">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+         <div>
+        <fieldset  class="a">
+         CRUD Operations-HRMS
+        <img src="img1.jpeg" alt="CRUD" width="175px" align="right"; widht 500px;>
+        </fieldset>
+    </div>
+
+
+        <nav class="sidebar__menu">
+            <a href="#" class="sidebar__item sidebar__item--active">
+                Dashboard
+            </a>
+
+            <a href="#" class="sidebar__item">
+                Employees
+            </a>
+
+            <a href="#" class="sidebar__item">
+                Leave
+            </a>
+
+            <a href="#" class="sidebar__item">
+                Payroll
+            </a>
+
+            <a href="#" class="sidebar__item">
+                Settings
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard">
+
+        <!-- Header -->
+        <header class="dashboard__header">
+            <h1 class="dashboard__title">Dashboard Overview</h1>
+        </header>
+
+        <!-- Stats -->
+        <section class="stats">
+            <div class="stats__card">
+                <h2 class="stats__number">48</h2>
+                <p class="stats__label">Total Employees</p>
+            </div>
+
+            <div class="stats__card">
+                <h2 class="stats__number stats__number--success">42</h2>
+                <p class="stats__label">Active</p>
+            </div>
+
+            <div class="stats__card">
+                <h2 class="stats__number stats__number--warning">6</h2>
+                <p class="stats__label">On Leave</p>
+            </div>
+
+            <div class="stats__card">
+                <h2 class="stats__number">Rs.4.2L</h2>
+                <p class="stats__label">Payroll</p>
+            </div>
+        </section>
+
+        <!-- Employee Cards -->
+        <section class="employees">
+            <h2 class="employees__title">Employee Cards</h2>
+
+            <div class="employees__grid">
+
+                <article class="employee-card">
+                    <div class="employee-card__avatar">RK</div>
+                    <div class="employee-card__status employee-card__status--active"></div>
+
+                    <h3 class="employee-card__name">Ravi Kumar</h3>
+                    <p class="employee-card__department">Engineering</p>
+                    <p class="employee-card__salary">Rs.55,000</p>
+                </article>
+
+                <article class="employee-card">
+                    <div class="employee-card__avatar">PS</div>
+                    <div class="employee-card__status employee-card__status--active"></div>
+
+                    <h3 class="employee-card__name">Priya Sharma</h3>
+                    <p class="employee-card__department">Design</p>
+                    <p class="employee-card__salary">Rs.48,000</p>
+                </article>
+
+                <article class="employee-card">
+                    <div class="employee-card__avatar">AN</div>
+                    <div class="employee-card__status employee-card__status--inactive"></div>
+
+                    <h3 class="employee-card__name">Anitha Nair</h3>
+                    <p class="employee-card__department">HR</p>
+                    <p class="employee-card__salary">Rs.42,000</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Employee Table -->
+        <section class="table-section">
+            <h2 class="table-section__title">Employee Records</h2>
+
+            <div class="table-section__wrapper">
+
+                <table class="employee-table">
+
+                    <thead class="employee-table__head">
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Salary</th>
+                            <th>Experience</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>E01</td>
+                            <td>Ravi Kumar</td>
+                            <td>Engineering</td>
+                            <td>Rs.55,000</td>
+                            <td>3 yrs</td>
+                            <td>
+                                <span class="badge badge--active">
+                                    Active
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>E02</td>
+                            <td>Priya Sharma</td>
+                            <td>Design</td>
+                            <td>Rs.48,000</td>
+                            <td>2 yrs</td>
+                            <td>
+                                <span class="badge badge--active">
+                                    Active
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>E03</td>
+                            <td>Karthik Raja</td>
+                            <td>Engineering</td>
+                            <td>Rs.62,000</td>
+                            <td>5 yrs</td>
+                            <td>
+                                <span class="badge badge--active">
+                                    Active
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>E04</td>
+                            <td>Anitha Nair</td>
+                            <td>HR</td>
+                            <td>Rs.42,000</td>
+                            <td>4 yrs</td>
+                            <td>
+                                <span class="badge badge--inactive">
+                                    Inactive
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>E05</td>
+                            <td>Meera Pillai</td>
+                            <td>Design</td>
+                            <td>Rs.52,000</td>
+                            <td>6 yrs</td>
+                            <td>
+                                <span class="badge badge--active">
+                                    Active
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>E06</td>
+                            <td>Suresh Babu</td>
+                            <td>Engineering</td>
+                            <td>Rs.71,000</td>
+                            <td>8 yrs</td>
+                            <td>
+                                <span class="badge badge--active">
+                                    Active
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>E07</td>
+                            <td>Lakshmi Devi</td>
+                            <td>HR</td>
+                            <td>Rs.38,000</td>
+                            <td>1 yrs</td>
+                            <td>
+                                <span class="badge badge--active">
+                                    Active
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>E08</td>
+                            <td>Arjun Menon</td>
+                            <td>Engineering</td>
+                            <td>Rs.58,000</td>
+                            <td>4 yrs</td>
+                            <td>
+                                <span class="badge badge--active">
+                                    Active
+                                </span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
